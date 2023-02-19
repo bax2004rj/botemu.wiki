@@ -1,0 +1,1 @@
+This section explains the controls in more depth than the readme and includes more in-depth explanations of how some control methods work.
