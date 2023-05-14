@@ -35,7 +35,11 @@ The core concept is that sections of motors are directly controlled by an indivi
 - Pushing both at the same value will make it move forward/backwards
 ### Controls
 W/S simulates left side
+
 Arrow up/down simulates right side
+
 Q simulates intake
+
 E powers up flywheel
+
 Tab fires the disk
